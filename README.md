@@ -147,12 +147,12 @@ An on-demand EV rescue service. Users request charging when their EV is stranded
 
 ## Areas of Interest
 
--Software Engineering and Application Development
--Backend Development and API Architecture
--Python-Based Software Solutions
--Database Design and Management
--Scalable and Maintainable Applications
--AI-Powered Software Products
+- Software Engineering and Application Development
+- Backend Development and API Architecture
+- Python-Based Software Solutions
+- Database Design and Management
+- Scalable and Maintainable Applications
+- AI-Powered Software Products
 
 
 ## GitHub Trophies
