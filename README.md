@@ -1,9 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Prem%20Vadnere&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20Python&descAlignY=60&descSize=20" alt="Prem Vadnere banner" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Prem%20Vadnere&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Prem Vadnere Banner"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Full+Stack+Developer;Building+AI-powered+software+that+solves+real+problems;Python+%C2%B7+Django+%C2%B7+REST+APIs+%C2%B7+LLM+Applications" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Software+Developer;Full+Stack+Developer;Building+Scalable+Web+Applications;Python+%C2%B7+Django+%C2%B7+JavaScript+%C2%B7+REST+APIs" alt="Typing animation" />
 </a>
 
 <br/>
@@ -11,7 +12,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/premvadnere1)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vadnereprem@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PremInnovates)
-<!-- TODO: add LinkedIn badge: [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL) -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prem-vadnere-414b14276/)
 
 </div>
 
