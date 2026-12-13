@@ -97,7 +97,7 @@ A platform for booking repair appointments for electronic devices.
 
 **Tech:** Web technologies, backend services
 <!-- TODO: add repo link -->
-**Repository:** [View repositories](https://github.com/PremInnovates?tab=repositories)
+**Repository:** [View repositories](https://github.com/PremInnovates/E-Service)
 
   </td>
     <td width="50%" valign="top">
@@ -113,7 +113,7 @@ An on-demand EV rescue service. Users request charging when their EV is stranded
 **Other:** Location tracking, SQLite3
 
 <!-- TODO: add repo link -->
-**Repository:** [View repositories](https://github.com/PremInnovates?tab=repositories)
+**Repository:** [View repositories](https://github.com/PremInnovates/ChargeNow_Backend_Django)
 
   </td>
   </tr>
@@ -138,24 +138,22 @@ An on-demand EV rescue service. Users request charging when their EV is stranded
 
 ## Currently Learning
 
-<!-- TODO: list 2–4 current learning topics, e.g. "Advanced LLM application architecture" -->
+- Advanced Python Programming & Problem Solving
+- Backend Development with Django & REST APIs
+- Full Stack Web Development
+- Software Engineering Principles & Database Management
 
 ---
 
 ## Areas of Interest
 
-- AI agents and LLM-powered applications
-- Software engineering and clean backend architecture
-- Python development and REST API design
-- Product-driven development: building software with real market demand
+-Software Engineering and Application Development
+-Backend Development and API Architecture
+-Python-Based Software Solutions
+-Database Design and Management
+-Scalable and Maintainable Applications
+-AI-Powered Software Products
 
----
-
-## Certifications & Achievements
-
-<!-- TODO: add certifications or achievements with issuer and year, or remove this section -->
-
----
 
 ## GitHub Trophies
 
