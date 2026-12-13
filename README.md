@@ -154,17 +154,6 @@ An on-demand EV rescue service. Users request charging when their EV is stranded
 - Scalable and Maintainable Applications
 - AI-Powered Software Products
 
-
-## GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=PremInnovates&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Trophies" />
-
-</div>
-
----
-
 ## Connect With Me
 
 <div align="center">
