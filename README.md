@@ -1,166 +1,223 @@
+
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:0F172A,100:0891B2&height=240&section=header&text=PREM%20VADNERE&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL%20STACK%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=220&section=header&text=Prem%20Vadnere&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer%20%7C%20Full%20Stack%20Developer&descAlignY=60&descSize=20" width="100%" alt="Prem Vadnere Banner"/>
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=06B6D4&center=true&vCenter=true&width=760&lines=Software+Developer;Full+Stack+Developer;Building+Scalable+Web+Applications;Python+%C2%B7+Django+%C2%B7+JavaScript+%C2%B7+REST+APIs" alt="Typing animation" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=22D3EE&center=true&vCenter=true&width=750&lines=Software+Engineer+in+Progress;Backend+Development+%7C+Python+%7C+Django;Full+Stack+Web+Development;Building+Practical+Software+Solutions" alt="Typing SVG" />
 
 <br/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/premvadnere1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vadnereprem@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PremInnovates)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prem-vadnere-414b14276/)
+<a href="https://github.com/PremInnovates">
+<img src="https://img.shields.io/badge/GitHub-PremInnovates-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://www.linkedin.com/in/prem-vadnere-414b14276/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="mailto:vadnereprem@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://instagram.com/premvadnere1">
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=PremInnovates&label=PROFILE+VIEWS&color=0891B2&style=flat-square" />
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I am a **Full Stack Developer** with an **MSc IT** background, focused on **Software Engineering**, **Backend Development**, and **Python Development**. I build **AI-powered applications** and production-ready web platforms, with an emphasis on clean architecture, maintainable code, and products that solve real user problems.
+Hello! I'm **Prem Vadnere**, an aspiring Software Engineer and Full Stack Developer pursuing my **Master of Science in Information Technology (MSc IT)** at GLS University, Ahmedabad.
 
-- **Interests:** Software engineering, backend systems, Python, LLM-based applications, AI agents, and automation
-- **Goal:** Become a top-tier Full Stack and AI Developer who ships products with real-world impact and eventually builds software that generates income
+I enjoy developing practical software applications, solving technical problems, designing backend systems, and building applications that deliver meaningful solutions.
 
----
-
-## Technical Skills
-
-<div align="center">
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white)
-![Objective-C](https://img.shields.io/badge/Objective--C-3A95E3?style=flat-square&logo=apple&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
-
-### Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-8511FA?style=flat-square&logo=bootstrap&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-
-### Backend & AI
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0EA5E9?style=flat-square)
-![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D42029?style=flat-square&logo=apache&logoColor=white)
-![Apache Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=flat-square&logo=apache-tomcat&logoColor=black)
-![Joomla](https://img.shields.io/badge/Joomla-5091CD?style=flat-square&logo=joomla&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazon-aws&logoColor=white)
-
-### Databases & Data
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-### Tools & Design
-![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=flat-square&logo=windows-terminal&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Adobe](https://img.shields.io/badge/Adobe-FF0000?style=flat-square&logo=adobe&logoColor=white)
-
-</div>
+- 🎓 Pursuing MSc IT at GLS University.
+- 💻 Interested in Software Engineering and Backend Development.
+- 🐍 Working with Python, Django and REST APIs.
+- 🌐 Exploring Full Stack Web Development.
+- 🗄️ Interested in database design and application architecture.
+- 🚀 Focused on improving problem-solving and development skills.
+- 🎯 Career Goal: Software Engineer / Software Developer.
 
 ---
 
-## Featured Projects
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,php,c,cpp,dart,swift&perline=9" />
+</p>
+
+### 🎨 Frontend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,jquery,react,angular&perline=9" />
+</p>
+
+### ⚙️ Backend Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=django,fastapi,nodejs,express,flask&perline=9" />
+</p>
+
+### 🗄️ Databases
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite&perline=9" />
+</p>
+
+### ☁️ Cloud & Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,git,github,postman,npm,figma,vscode,linux,windows&perline=9" />
+</p>
+
+### 📚 Additional Technologies
+
+<p align="left">
+<img src="https://img.shields.io/badge/REST%20API-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white" />
+<img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+</p>
+
+---
+
+## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### eService
-A platform for booking repair appointments for electronic devices.
+### ⚡ ChargeNow
 
-**Tech:** Web technologies, backend services
-<!-- TODO: add repo link -->
-**Repository:** [View repositories](https://github.com/PremInnovates/E-Service)
+**On-Demand EV Charging Platform**
 
-  </td>
-    <td width="50%" valign="top">
+A platform that allows electric vehicle owners to request mobile charging services when their vehicle runs low on battery.
 
-### ChargeNow
-**Status:** Completed
+**Key Features**
+- User authentication.
+- EV charging service bookings.
+- Battery percentage selection.
+- Booking management.
+- Razorpay payment integration.
+- REST API development.
+- Django Admin Panel.
 
-An on-demand EV rescue service. Users request charging when their EV is stranded with a low or dead battery at an unknown location, and a ChargeNow technician drives a charging van to them.
+**Technology Stack**
 
-**Frontend:** HTML, CSS, JavaScript, Bootstrap
-**Backend:** Python (Django), REST APIs
-**Payments:** Razorpay integration
-**Other:** Location tracking, SQLite3
+Python · Django · Django REST Framework · Flutter · SQLite · Razorpay
 
-<!-- TODO: add repo link -->
-**Repository:** [View repositories](https://github.com/PremInnovates/ChargeNow_Backend_Django)
+<br/>
 
-  </td>
-  </tr>
+<a href="https://github.com/PremInnovates/ChargeNow_Backend_Django">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🔧 eService
+
+**Electronic Service & Maintenance Platform**
+
+A web-based platform designed to help users book appointments for electronic device repair and maintenance services.
+
+**Key Features**
+- Service appointment booking.
+- Customer service requests.
+- Appointment management.
+- Backend development.
+- Database management.
+
+**Technology Stack**
+
+HTML · CSS · JavaScript · Bootstrap · PHP · MySQL
+
+<br/>
+
+<a href="https://github.com/PremInnovates/E-Service">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
 </table>
 
 ---
 
-## GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="180" alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=PremInnovates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false" />
-<img height="180" alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=PremInnovates&layout=compact&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/PremInnovates">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=PremInnovates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub Statistics" />
+</a>
 
-<br/>
+<a href="https://github.com/PremInnovates">
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PremInnovates&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</a>
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=PremInnovates&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=PremInnovates&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/><br/>
+
+### 📈 Contribution Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PremInnovates&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution Graph" />
 
 </div>
 
 ---
 
-## Currently Learning
-
-- Advanced Python Programming & Problem Solving
-- Backend Development with Django & REST APIs
-- Full Stack Web Development
-- Software Engineering Principles & Database Management
-
----
-
-## Areas of Interest
-
-- Software Engineering and Application Development
-- Backend Development and API Architecture
-- Python-Based Software Solutions
-- Database Design and Management
-- Scalable and Maintainable Applications
-- AI-Powered Software Products
-
-## Connect With Me
+## 🐍 Contribution Snake
 
 <div align="center">
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/premvadnere1)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vadnereprem@gmail.com)
+<img src="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
 
-<img src="https://komarev.com/ghpvc/?username=PremInnovates&label=Profile%20views&color=06B6D4&style=flat-square" alt="Profile views" />
+</div>
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python Programming.
+- Django and Django REST Framework.
+- Backend Development and API Architecture.
+- Database Design and Optimization.
+- Full Stack Web Development.
+- Software Engineering Principles.
+- Data Structures and Problem Solving.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in connecting with developers, learning new technologies, collaborating on projects, and exploring software development opportunities.
+
+<a href="mailto:vadnereprem@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL%20ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/prem-vadnere-414b14276/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br/><br/>
+
+### 💡 "Building today. Improving every day."
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:0F172A,100:020617&height=120&section=footer" width="100%" />
 
 </div>
