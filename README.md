@@ -191,15 +191,6 @@ The statistics below are generated automatically from GitHub activity. They are 
 
 
 
-## GitHub Activity Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PremInnovates&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph" />
-
-</div>
-
-
 **Verified information**
 - Featured repositories: ChargeNow (Django REST Framework backend) and E-Service (PHP and MySQL).
 
