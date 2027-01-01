@@ -180,15 +180,6 @@ The statistics below are generated automatically from GitHub activity. They are 
 
 
 
-## GitHub Contribution Calendar
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/22d3ee/PremInnovates" alt="Prem's GitHub Contribution Chart" width="100%" />
-
-</div>
-
-
 
 
 **Verified information**
