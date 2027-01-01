@@ -185,19 +185,38 @@ The statistics below are generated automatically from GitHub activity. They are 
 **Verified information**
 - Featured repositories: ChargeNow (Django REST Framework backend) and E-Service (PHP and MySQL).
 
+
 ---
 
 ## Contribution Snake
 
-The contribution snake is generated daily from my GitHub contribution graph by a GitHub Actions workflow.
+<p align="center">
+  Watch my GitHub contributions come to life! 🐍
+</p>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake-dark.svg" />
+
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg" />
+
+    <img
+      alt="GitHub Contribution Snake Animation"
+      src="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg"
+      width="100%" />
+  </picture>
 
 </div>
 
+<p align="center">
+  <sub>Generated automatically every day using GitHub Actions.</sub>
+</p>
+
 ---
+
 
 ## Current Focus
 
