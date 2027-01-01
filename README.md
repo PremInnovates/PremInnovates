@@ -148,26 +148,32 @@ PHP · MySQL
 
 ---
 
+
 ## GitHub Statistics
 
-The statistics below are generated automatically by third-party services from live GitHub data. They are not manually maintained, and their values may change as activity changes.
+The statistics below are generated automatically from GitHub activity. They are updated dynamically and are not manually maintained.
 
 <div align="center">
 
-<a href="https://github.com/PremInnovates">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=PremInnovates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics" />
-</a>
-<a href="https://github.com/PremInnovates">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PremInnovates&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used languages" />
-</a>
+  <!-- GitHub Overall Statistics -->
+  <a href="https://github.com/PremInnovates">
+    <img height="180" src="https://github-readme-stats.vercel.app/api?username=PremInnovates&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github" alt="GitHub statistics and total commits" />
+  </a>
 
-<br/><br/>
+  <!-- Most Used Languages -->
+  <a href="https://github.com/PremInnovates">
+    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PremInnovates&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used programming languages" />
+  </a>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=PremInnovates&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <br/><br/>
 
-<br/><br/>
+  <!-- GitHub Contribution Streak -->
+  <img width="70%" src="https://streak-stats.demolab.com?user=PremInnovates&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PremInnovates&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" alt="Contribution graph" />
+  <br/><br/>
+
+  <!-- GitHub Activity Graph -->
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PremInnovates&bg_color=0d1117&color=22d3ee&line=0891b2&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
 </div>
 
