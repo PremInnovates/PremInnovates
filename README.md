@@ -191,28 +191,19 @@ The statistics below are generated automatically from GitHub activity. They are 
 ## Contribution Snake
 
 <p align="center">
-  Watch my GitHub contributions come to life! 🐍
+  <b>My GitHub Contributions in Motion 🐍</b>
 </p>
 
 <div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake-dark.svg" />
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg" />
-
-    <img
-      alt="GitHub Contribution Snake Animation"
-      src="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg"
-      width="100%" />
-  </picture>
-
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg" />
+<img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/PremInnovates/PremInnovates/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
 </div>
 
 <p align="center">
-  <sub>Generated automatically every day using GitHub Actions.</sub>
+  <sub>Automatically generated daily with GitHub Actions.</sub>
 </p>
 
 ---
